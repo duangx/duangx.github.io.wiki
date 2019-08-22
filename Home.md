@@ -1,4 +1,4 @@
-
+```shell
 #------内核优化结束--------
 [root@localhost SWBackup]$ 
 [root@localhost SWBackup]$ 
@@ -130,4 +130,7 @@
 124 net.ipv4.neigh.default.gc_thresh3 = 4096
 125 
 126 #------内核优化结束--------
-````
+
+***
+
+```
