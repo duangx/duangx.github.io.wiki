@@ -1,3 +1,4 @@
+```bash
 [root@172-18-128-25 yzadmin]$ cat  /etc/ansible/auto_disk22.sh 
 #!/bin/bash
 PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
@@ -55,3 +56,4 @@ else
     echo "Error, timeout!"
         exit 3
 fi
+```
